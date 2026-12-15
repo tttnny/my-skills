@@ -1,3 +1,5 @@
+import json
+import marketplace
 from pathlib import Path
 import tempfile
 import unittest
@@ -10,6 +12,29 @@ class SyncTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory(dir=sync.ROOT / "tmp")
         self.addCleanup(temp.cleanup)
         self.folder = Path(temp.name)
+
+    def test_marketplace(self):
+        def add(path):
+            folder = self.folder / "skills" / path
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / "SKILL.md").touch()
+
+        def groups():
+            marketplace.generate(self.folder)
+            data = json.loads((self.folder / ".claude-plugin/marketplace.json").read_text())
+            return {p["name"]: [p["source"] + path[1:] for path in p["skills"]]
+                    for p in data["plugins"]}
+
+        add("project/a")
+        add("project/matt/b")
+        self.assertEqual(groups(), {"project": ["./skills/project/a"],
+                                    "project-matt": ["./skills/project/matt/b"]})
+        add("project/pstack/c")
+        add("global/d")
+        (self.folder / "skills/project/a").rename(self.folder / "skills/global/a")
+        self.assertEqual(groups(), {"global": ["./skills/global/a", "./skills/global/d"],
+                                    "project-matt": ["./skills/project/matt/b"],
+                                    "project-pstack": ["./skills/project/pstack/c"]})
 
     def test_customization(self):
         original = b"name: old\n1\n2\n3\n4\n"

@@ -22,6 +22,14 @@ npx skills add ./skills/project/pstack --list
 
 ## 安装
 
+运行以下命令可按组选择技能。用左右方向键折叠或展开分组，光标停在组名时按空格可整组选中，按回车确认。选择器只显示一级分组，`project/matt` 和 `project/pstack` 分别显示为 **Project Matt** 和 **Project Pstack**。
+
+```bash
+npx skills add tttnny/my-skills
+```
+
+每日同步会根据 `skills/` 下的实际目录重新生成 [分组配置](.claude-plugin/marketplace.json)。手动增删或移动技能后，可在仓库根目录运行 `python3 scripts/marketplace.py` 立即更新配置。
+
 [matt 的 `tdd`](skills/project/matt/tdd/SKILL.md) 用于测试驱动开发，[pstack 的 `regression-test`](skills/project/pstack/regression-test/SKILL.md) 用于复现缺陷并验证修复。两者可以同时安装。
 
 ```bash
