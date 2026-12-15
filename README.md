@@ -6,7 +6,7 @@
 | --- | --- |
 | [project](skills/project/) | [matt](skills/project/matt/)、[pstack](skills/project/pstack/)、[test-audit](skills/project/test-audit/SKILL.md) |
 | [personal](skills/personal/) | [aihot](skills/personal/aihot/SKILL.md)、[storage-analyzer](skills/personal/storage-analyzer/SKILL.md) |
-| [global](skills/global/) | [leader](skills/global/leader/SKILL.md)、[bro](skills/global/bro/SKILL.md)、[writing-for-agents](skills/global/writing-for-agents/SKILL.md)、[retro](skills/global/retro/SKILL.md)、[answer-me-with-html](skills/global/answer-me-with-html/SKILL.md) |
+| [global](skills/global/) | [leader](skills/global/leader/SKILL.md)、[neat-freak](skills/global/neat-freak/SKILL.md)、[code-review](skills/global/code-review/SKILL.md)、[bro](skills/global/bro/SKILL.md)、[writing-for-agents](skills/global/writing-for-agents/SKILL.md)、[retro](skills/global/retro/SKILL.md)、[answer-me-with-html](skills/global/answer-me-with-html/SKILL.md) |
 | [other](skills/other/) | [clipping-to-note](skills/other/clipping-to-note/SKILL.md) |
 
 ## 查看技能
@@ -51,9 +51,9 @@ npx skills remove clipping-to-note
 
 | 上游 | 收录范围 |
 | --- | --- |
-| [tttnny/matt-skills-lynn](https://github.com/tttnny/matt-skills-lynn) | 跟踪 `skills/`，新增技能放入 `project/matt`。保留 `global` 下的 writing-for-agents、retro |
+| [tttnny/matt-skills-lynn](https://github.com/tttnny/matt-skills-lynn) | 跟踪 `skills/`，新增技能放入 `project/matt`。保留 `global` 下的 writing-for-agents、retro、code-review |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | 跟踪 `skills/`，新增技能放入 `project/pstack`。保留 `global/bro`，上游 tdd 映射到 regression-test |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | aihot、storage-analyzer、leader |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | aihot、storage-analyzer、leader、neat-freak |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | test-audit |
 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | answer-me-with-html |
 

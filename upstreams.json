@@ -11,6 +11,11 @@
         "dest": "global/leader",
         "tree": "3e69e867ac769f3928252abcf1ecb1520ba369e0"
       },
+      "neat-freak": {
+        "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+        "dest": "global/neat-freak",
+        "tree": "2626b838ef0b59826b97bb6b906794deea5e5ef7"
+      },
       "storage-analyzer": {
         "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
         "dest": "personal/storage-analyzer",
@@ -351,7 +356,7 @@
       },
       "skills/engineering/code-review": {
         "base": "695cda770df2f5e28d003fb11df47b487ee3f89e",
-        "dest": "project/matt/code-review",
+        "dest": "global/code-review",
         "tree": "c4a8346b42a650c694eafdb7109e999708245e7c"
       },
       "skills/engineering/codebase-design": {
