@@ -1,4 +1,3 @@
-import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -19,16 +18,9 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(sync.merge_text(original, local, incoming, self.folder, "a"),
                          local + b"5\n")
 
-    def test_model_conflict(self):
-        with patch("sync.urllib.request.urlopen") as api, patch.dict(sync.os.environ, GH_TOKEN="mock"):
-            response = api.return_value.__enter__.return_value
-            def run(selection):
-                response.read.return_value = json.dumps({"choices": [{"finish_reason": "stop",
-                    "message": {"content": json.dumps({"keep": selection})}}]})
-                return sync.merge_text(b"a\n", b"b\n", b"a2\nc\n", self.folder, "a")
-            self.assertEqual(run([0, 2]), b"b\nc\n")
-            with self.assertRaises(ValueError):
-                run([1, 2])
+    def test_conflict(self):
+        with self.assertRaisesRegex(ValueError, "manual review"):
+            sync.merge_text(b"a\n", b"b\n", b"c\n", self.folder, "a")
 
     def test_delete_conflict(self):
         with self.assertRaises(ValueError):
@@ -62,17 +54,26 @@ class SyncTests(unittest.TestCase):
         git("config", "uploadpack.allowFilter", "true")
         git("config", "uploadpack.allowAnySHA1InWant", "true")
         config = {"discover": "project/pstack", "skills": {}}
-        def plan():
+        def plan(pending=False):
             issues = []
-            with patch.object(sync, "SKILLS", self.folder / "local"):
-                result = list(sync.plan(client, config, self.folder, set(), issues))
-            self.assertEqual(issues, [])
+            with patch.object(sync, "SKILLS", self.folder / "checkout"):
+                result = list(sync.plan(client, config, self.folder, set(), issues, "test/repo"))
+            if pending:
+                self.assertIn("manual review", issues[0][1])
+                self.assertIn("compare/", issues[0][2])
+            else:
+                self.assertEqual(issues, [])
             return result
         target, _, files = plan()[0]
         target.mkdir(parents=True)
         (target / "SKILL.md").write_bytes(files["SKILL.md"][1])
         self.assertEqual(plan(), [])
         commit("one\n/tdd\n")
+        baseline = config["skills"]["skills/demo"].copy()
+        (target / "SKILL.md").write_bytes(files["SKILL.md"][1] + b"mine\n")
+        self.assertEqual(plan(pending=True), [])
+        self.assertEqual(config["skills"]["skills/demo"], baseline)
+        (target / "SKILL.md").write_bytes(files["SKILL.md"][1])
         self.assertTrue(plan()[0][2]["SKILL.md"][1].endswith(b"/regression-test\n"))
 
 
