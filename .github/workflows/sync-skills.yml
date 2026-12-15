@@ -1,0 +1,65 @@
+name: Sync upstream skills
+
+on:
+  schedule:
+    - cron: '23 20 * * *' # 04:23 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      test_model:
+        description: Test GitHub Models with a synthetic conflict
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: sync-upstream-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Test merge behavior
+        run: /usr/bin/python3 -B scripts/test_sync.py
+      - name: Verify model access
+        if: inputs.test_model
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd scripts
+          /usr/bin/python3 -B - <<'PY'
+          import sync
+          result = sync.model_merge("color=blue\n", "color=red\n", "color=blue\nsize=small\n")
+          assert result == "color=red\nsize=small\n", repr(result)
+          PY
+      - name: Compare and merge
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: /usr/bin/python3 -B scripts/sync.py
+      - name: Publish validated updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -f -- skills upstreams.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync upstream skills"
+          gh auth setup-git
+          git push origin HEAD:main
+      - name: Report unresolved updates
+        if: steps.merge.outputs.pending == 'true'
+        run: |
+          echo "::error::Some skills were held back. See Pending entries in Compare and merge."
+          exit 1

@@ -1,0 +1,3 @@
+interface:
+  display_name: "拉取请求审查"
+  short_description: "写出便于快速审查的 PR 正文"
