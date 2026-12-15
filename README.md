@@ -5,8 +5,8 @@
 | 分类 | 技能 |
 | --- | --- |
 | [project](skills/project/) | [matt](skills/project/matt/)、[pstack](skills/project/pstack/)、[test-audit](skills/project/test-audit/SKILL.md) |
-| [personal](skills/personal/) | [aihot](skills/personal/aihot/SKILL.md)、[storage-analyzer](skills/personal/storage-analyzer/SKILL.md) |
-| [global](skills/global/) | [leader](skills/global/leader/SKILL.md)、[neat-freak](skills/global/neat-freak/SKILL.md)、[code-review](skills/global/code-review/SKILL.md)、[bro](skills/global/bro/SKILL.md)、[writing-for-agents](skills/global/writing-for-agents/SKILL.md)、[retro](skills/global/retro/SKILL.md)、[answer-me-with-html](skills/global/answer-me-with-html/SKILL.md) |
+| [personal](skills/personal/) | [aihot](skills/personal/aihot/SKILL.md) |
+| [global](skills/global/) | [storage-analyzer](skills/global/storage-analyzer/SKILL.md)、[leader](skills/global/leader/SKILL.md)、[neat-freak](skills/global/neat-freak/SKILL.md)、[code-review](skills/global/code-review/SKILL.md)、[bro](skills/global/bro/SKILL.md)、[writing-for-agents](skills/global/writing-for-agents/SKILL.md)、[retro](skills/global/retro/SKILL.md)、[answer-me-with-html](skills/global/answer-me-with-html/SKILL.md) |
 | [other](skills/other/) | [clipping-to-note](skills/other/clipping-to-note/SKILL.md) |
 
 ## 查看技能

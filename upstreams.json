@@ -18,7 +18,7 @@
       },
       "storage-analyzer": {
         "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-        "dest": "personal/storage-analyzer",
+        "dest": "global/storage-analyzer",
         "tree": "ace331edc0c7fb5c23dca07358a14cfc26f498ce"
       }
     }

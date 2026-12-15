@@ -12,7 +12,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 LOCK = ROOT / "upstreams.json"
 SKILLS = ROOT / "skills"
-MANUAL = {"personal/storage-analyzer", "global/leader", "project/test-audit",
+MANUAL = {"global/storage-analyzer", "global/leader", "project/test-audit",
           "project/pstack/regression-test", "global/retro"}
 
 
