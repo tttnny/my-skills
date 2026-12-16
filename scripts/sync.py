@@ -58,6 +58,10 @@ def validate(dest, files):
     require(text.startswith("---\n") and "\n---\n" in text, "missing frontmatter")
     meta = yaml.safe_load(text.split("\n---\n", 1)[0])
     require(meta["name"] == Path(dest).name and meta["description"].strip(), "invalid metadata")
+    if dest == "global/code-review":
+        require("setup-matt-pocock-skills" not in text and
+                meta.get("disable-model-invocation") is not True,
+                "code-review must work independently and remain callable by Matt")
     if dest in MANUAL:
         policy = yaml.safe_load(files["agents/openai.yaml"][1])
         require(meta.get("disable-model-invocation") is True and

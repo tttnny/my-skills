@@ -51,6 +51,15 @@ class SyncTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sync.merge({"file": (420, b"old")}, {"file": (420, b"edit")}, {}, self.folder)
 
+    def test_review_without_setup(self):
+        dest = "global/code-review"
+        files = sync.local_files(sync.SKILLS / dest)
+        sync.validate(dest, files)
+        mode, text = files["SKILL.md"]
+        files["SKILL.md"] = mode, text + b"Run /setup-matt-pocock-skills first."
+        with self.assertRaisesRegex(ValueError, "code-review"):
+            sync.validate(dest, files)
+
     def test_policies(self):
         for dest in sync.MANUAL:
             files = sync.local_files(sync.SKILLS / dest)
