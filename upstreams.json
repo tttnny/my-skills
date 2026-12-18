@@ -26,9 +26,9 @@
   "QingYunA/answer-me-with-html": {
     "skills": {
       "skills/answer-me-with-html": {
-        "base": "954545c7b6b8fefb18890be5bc8dfe65ce8882e6",
+        "base": "2025df59acca9ebf3eccb3cd3ccb73b9fac6157a",
         "dest": "global/answer-me-with-html",
-        "tree": "fb4e9c4151113780ac8db9e0850101c25b43f888"
+        "tree": "d9cb0a0fd677e643e04097cf323c26d4dcbec994"
       }
     }
   },
@@ -141,9 +141,9 @@
         "tree": "f547e992f39401b6300d79ad5e807fbd6f86aad6"
       },
       "skills/poteto-mode": {
-        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "base": "9e96163f882f3d9450a116ad7567c189a986ac3a",
         "dest": "project/pstack/poteto-mode",
-        "tree": "99ee86294bac621b5d256acdecf14edaeffce20b"
+        "tree": "3090ef06c485ab337542f12d5ad01b6ad8cb8dec"
       },
       "skills/principle-attack-the-premise": {
         "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
@@ -281,9 +281,9 @@
         "tree": "cb2ff404aeb6ca55214da24cc4f2b0c28d805c73"
       },
       "skills/setup-pstack": {
-        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "base": "9e96163f882f3d9450a116ad7567c189a986ac3a",
         "dest": "project/pstack/setup-pstack",
-        "tree": "33393492e19dd18116f6dfec14dd9b25e51b9cf0"
+        "tree": "1805179920434baad7415f301709dadce205b36e"
       },
       "skills/sharpen": {
         "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
