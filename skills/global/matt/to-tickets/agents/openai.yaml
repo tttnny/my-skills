@@ -1,0 +1,5 @@
+interface:
+  display_name: "拆解为工单"
+  short_description: "把计划拆成追踪弹式工单"
+policy:
+  allow_implicit_invocation: false

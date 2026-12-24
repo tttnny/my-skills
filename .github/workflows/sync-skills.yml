@@ -1,0 +1,49 @@
+name: Sync upstream skills
+
+on:
+  schedule:
+    - cron: '23 20 * * *' # 04:23 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Test merge behavior
+        run: /usr/bin/python3 -B scripts/test_sync.py
+      - name: Compare and merge
+        id: merge
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: /usr/bin/python3 -B scripts/sync.py
+      - name: Refresh skill groups
+        run: /usr/bin/python3 -B scripts/marketplace.py
+      - name: Publish validated updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -f -- skills upstreams.json .claude-plugin/marketplace.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync upstream skills"
+          gh auth setup-git
+          git push origin HEAD:main
+      - name: Report unresolved updates
+        if: steps.merge.outputs.pending == 'true'
+        run: |
+          echo "::error::Some skills were held back. See Pending entries in Compare and merge."
+          exit 1

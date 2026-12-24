@@ -1,0 +1,368 @@
+{
+  "KKKKhazix/khazix-skills": {
+    "skills": {
+      "aihot": {
+        "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+        "dest": "personal/aihot",
+        "tree": "16276cc73c2faf4214c145e066d5b72c6d915920"
+      },
+      "neat-freak": {
+        "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+        "dest": "global/tools/neat-freak",
+        "tree": "2626b838ef0b59826b97bb6b906794deea5e5ef7"
+      },
+      "storage-analyzer": {
+        "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+        "dest": "global/tools/storage-analyzer",
+        "tree": "ace331edc0c7fb5c23dca07358a14cfc26f498ce"
+      }
+    }
+  },
+  "NanmiCoder/ajiang-vibe-coding-skills": {
+    "skills": {
+      "skills/ajiang-ablation": {
+        "base": "1c769858fa635515731260bb58f06ffd17096178",
+        "dest": "global/ajiang/ajiang-ablation",
+        "tree": "417e3f51007f4dd7220e72d0d715cd6c43f52997"
+      },
+      "skills/ajiang-agent-team-orchestrator": {
+        "base": "1c769858fa635515731260bb58f06ffd17096178",
+        "dest": "global/ajiang/ajiang-agent-team-orchestrator",
+        "tree": "b57ba153638b0533431b0e7705d05c01f7e1505e"
+      },
+      "skills/ajiang-debug": {
+        "base": "1c769858fa635515731260bb58f06ffd17096178",
+        "dest": "global/ajiang/ajiang-debug",
+        "tree": "fb0193c2dec12cb99d15a9ca4cc04eb25777145d"
+      },
+      "skills/ajiang-git-commit-pr": {
+        "base": "1c769858fa635515731260bb58f06ffd17096178",
+        "dest": "global/ajiang/ajiang-git-commit-pr",
+        "tree": "ed9e34da947ad4f7c27f6fb56a2e3cd38ac1e47d"
+      }
+    }
+  },
+  "QingYunA/answer-me-with-html": {
+    "skills": {
+      "skills/answer-me-with-html": {
+        "base": "c68659545901507d99b9f0ed1d4d6397f591f2ce",
+        "dest": "global/tools/answer-me-with-html",
+        "tree": "9da6edac5cd583f098273cb38f7b364d6a8b11cc"
+      }
+    }
+  },
+  "backnotprop/pstack": {
+    "discover": "global/pstack",
+    "skills": {
+      "skills/architect": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/architect",
+        "tree": "700394675a0c50da60596e2d7e02c58a1957136b"
+      },
+      "skills/arena": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/arena",
+        "tree": "b648345ae455ef39fda228d59836d34c2ec59927"
+      },
+      "skills/automate-me": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/automate-me",
+        "tree": "d4446b0cf353baf20557aad39b22781bb229d99b"
+      },
+      "skills/benchmark-checklist": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/benchmark-checklist",
+        "tree": "e0ee8ddd36334b1301d5d0e299dd353210616f4e"
+      },
+      "skills/blast-radius": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/blast-radius",
+        "tree": "ed977cfdea6515c6fa16e9dd4247f6d4d53943a9"
+      },
+      "skills/bro": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/bro",
+        "tree": "45d1f4c1ec27d28c7b5525f72026ad1b7326b416"
+      },
+      "skills/correct": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/correct",
+        "tree": "4f2fd1667d100f48da1d9a6a4bd37c56a71853cc"
+      },
+      "skills/create-formal-verification-skill": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/create-formal-verification-skill",
+        "tree": "4e7454c598aac315f806ac37c078fc1e9d9ad4d9"
+      },
+      "skills/create-verification-skill": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/create-verification-skill",
+        "tree": "764e15418d818e1bf4e9805dbed3d5bb7a9d83f7"
+      },
+      "skills/figure-it-out": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/figure-it-out",
+        "tree": "3fcc3c8e7dc6d98ed60982a6a734dac0dffcbf99"
+      },
+      "skills/how": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/how",
+        "tree": "c0233e8d7feff6a9617ca56c47b9f310324e9391"
+      },
+      "skills/in-your-own-words": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/in-your-own-words",
+        "tree": "3945a8a650f29c4d0d77e03732ce7a21c6726f1b"
+      },
+      "skills/interrogate": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/interrogate",
+        "tree": "9e5a88f12a1c5b0b1636f05b547e008a4bab52f0"
+      },
+      "skills/ketchup": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/ketchup",
+        "tree": "8fcb3fd17abefe7a6d7c858a0f8898576a9a83b6"
+      },
+      "skills/ketchup-video": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/ketchup-video",
+        "tree": "ac4280ab5a7c00fc7ac3dc0ed66e195cf74f10a9"
+      },
+      "skills/maintain-formal-verification-skill": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/maintain-formal-verification-skill",
+        "tree": "0d662c23552fc4f674fc320a6fdd1c5780b6ca06"
+      },
+      "skills/maintain-verification-skill": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/maintain-verification-skill",
+        "tree": "b66fed47446295e2048902c7d0526feb378a7376"
+      },
+      "skills/make-bot-ui": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/make-bot-ui",
+        "tree": "31e22a34dbd14088789e2a1e7cb8a3924d4cc6f5"
+      },
+      "skills/no-comments": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/no-comments",
+        "tree": "eb54d1d6eb3a38cb0e95ec1b2fb2fcf1258b6532"
+      },
+      "skills/no-prose": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/no-prose",
+        "tree": "fc1169f78330154374dfe9411e1097a2c94205a2"
+      },
+      "skills/poteto-help": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/poteto-help",
+        "tree": "f547e992f39401b6300d79ad5e807fbd6f86aad6"
+      },
+      "skills/poteto-mode": {
+        "base": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+        "dest": "global/pstack/poteto-mode",
+        "tree": "337367a558b40c74bbb25d966cfb9b2b6cba567d"
+      },
+      "skills/principle-attack-the-premise": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-attack-the-premise",
+        "tree": "b5042111923c99c03c87b637ce3609a0a286533d"
+      },
+      "skills/principle-boundary-discipline": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-boundary-discipline",
+        "tree": "16b7256de8b61fcf14be0714a839ada0643cb2cd"
+      },
+      "skills/principle-build-the-lever": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-build-the-lever",
+        "tree": "c62d36fdbe15ac0dbcf080cc7815c563ec086374"
+      },
+      "skills/principle-encode-lessons-in-structure": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-encode-lessons-in-structure",
+        "tree": "c97857d798ca494da70f42754be5ae9e31e57b55"
+      },
+      "skills/principle-exhaust-the-design-space": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-exhaust-the-design-space",
+        "tree": "73f88b9b4afb429dabdedff632d31de052ec44dd"
+      },
+      "skills/principle-experience-first": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-experience-first",
+        "tree": "b57a7f38b2903269dee763845941a91cf9ad1c8c"
+      },
+      "skills/principle-explain-the-number": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-explain-the-number",
+        "tree": "1bfca997f148efbfaebb39bcc9dd7812c0a98aa8"
+      },
+      "skills/principle-fix-root-causes": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-fix-root-causes",
+        "tree": "3a13d0aab06b5cc7ca2d7441cec86eebfa1e9e03"
+      },
+      "skills/principle-foundational-thinking": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-foundational-thinking",
+        "tree": "cb8442b924dbd2b52f5d50cbb653f446381a1e1f"
+      },
+      "skills/principle-guard-the-context-window": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-guard-the-context-window",
+        "tree": "69fe38f2970127d4662889bc3604ba47e2706b3f"
+      },
+      "skills/principle-laziness-protocol": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-laziness-protocol",
+        "tree": "789b74122b2dec4699842286ef420f0fd48de45e"
+      },
+      "skills/principle-make-operations-idempotent": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-make-operations-idempotent",
+        "tree": "d8d2f98731d266a605977d7184e68ac14acd265c"
+      },
+      "skills/principle-migrate-callers-then-delete-legacy-apis": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-migrate-callers-then-delete-legacy-apis",
+        "tree": "f96b6e5fea87c302c9123becefa010dfdac96193"
+      },
+      "skills/principle-minimize-reader-load": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-minimize-reader-load",
+        "tree": "76e386c9ad6eeacd45f57018caac1e3651c041ae"
+      },
+      "skills/principle-model-the-domain": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-model-the-domain",
+        "tree": "a8339c5cbdd438030413acbd97f139db11b35810"
+      },
+      "skills/principle-never-block-on-the-human": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-never-block-on-the-human",
+        "tree": "68e562e4bdd9cb3f4ad7126610c2eb0be615dab2"
+      },
+      "skills/principle-outcome-oriented-execution": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-outcome-oriented-execution",
+        "tree": "9bd3c3540208e666e4ffe7b460192efab95b5da9"
+      },
+      "skills/principle-prove-it-works": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-prove-it-works",
+        "tree": "29778cecbbc8de028ee101bacd5e436dd919613d"
+      },
+      "skills/principle-redesign-from-first-principles": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-redesign-from-first-principles",
+        "tree": "ee1b1bb11c85f262d9eb7ff5bda63fbc98991828"
+      },
+      "skills/principle-separate-before-serializing-shared-state": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-separate-before-serializing-shared-state",
+        "tree": "11e74b2199f19caff832d044f3c0ac875071b0ea"
+      },
+      "skills/principle-sequence-verifiable-units": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-sequence-verifiable-units",
+        "tree": "c0af1bec4d17b0da9b3c3ed23479415606dc904a"
+      },
+      "skills/principle-subtract-before-you-add": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-subtract-before-you-add",
+        "tree": "bb66733ed5c41f5597811df433c0095d06a69dff"
+      },
+      "skills/principle-test-behavior-not-implementation": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-test-behavior-not-implementation",
+        "tree": "e836b43c35cbffcd5a4f0311a98e64a273f965f4"
+      },
+      "skills/principle-type-system-discipline": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/principle-type-system-discipline",
+        "tree": "933c20ab8ae81046c95912c44b9631fc3e9c7d87"
+      },
+      "skills/recall": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/recall",
+        "tree": "89129b0ab6ba7196666a8d4beb9bd89f3ae7ca24"
+      },
+      "skills/reflect": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/reflect",
+        "tree": "e8fe87830549379a4ea06d0cea8634d3c10b1168"
+      },
+      "skills/reframe": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/reframe",
+        "tree": "cb2ff404aeb6ca55214da24cc4f2b0c28d805c73"
+      },
+      "skills/setup-pstack": {
+        "base": "9e96163f882f3d9450a116ad7567c189a986ac3a",
+        "dest": "global/pstack/setup-pstack",
+        "tree": "1805179920434baad7415f301709dadce205b36e"
+      },
+      "skills/sharpen": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/sharpen",
+        "tree": "ac315e8dcc8f49833d95c2105c95a60803363d34"
+      },
+      "skills/show-me-your-work": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/show-me-your-work",
+        "tree": "df6c6f089da420504ec48a98910cf586baaede3b"
+      },
+      "skills/statechart": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/statechart",
+        "tree": "e5eb6baff30a90dd48da786ad3005a7f74fe9b86"
+      },
+      "skills/swarm": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/swarm",
+        "tree": "2465664492e3ca747c8aa6fb59a1a92e0fcda4fc"
+      },
+      "skills/tdd": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/tdd",
+        "tree": "8396eacd300a997047ce604d22f6648cc28768d7"
+      },
+      "skills/teach": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/teach",
+        "tree": "e7b69b36fc70b560aac35ad7f90b56ac0dc5b040"
+      },
+      "skills/technical-writing": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/technical-writing",
+        "tree": "d7f4332af644ace8031db558b7a6be90a22a4d55"
+      },
+      "skills/typescript-best-practices": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/typescript-best-practices",
+        "tree": "23f8582b80a61a67a906e6db77aab8934e98f18d"
+      },
+      "skills/unslop": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/unslop",
+        "tree": "e1711c7243f1754cf500b697dd55b5151bc9fd06"
+      },
+      "skills/why": {
+        "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "dest": "global/pstack/why",
+        "tree": "6d3bb5eaeb80eb7fcc788f38da777094d63d53b6"
+      }
+    }
+  },
+  "openclaw/openclaw": {
+    "skills": {
+      ".agents/skills/test-audit": {
+        "base": "619451ff409ec9eed1710f5e9e262e2863dae78a",
+        "dest": "global/tools/test-audit",
+        "tree": "4281f56ac7fdec9ab981b17a411157fa2e58146f"
+      }
+    }
+  }
+}

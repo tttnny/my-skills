@@ -1,0 +1,5 @@
+interface:
+  display_name: "grilling"
+  short_description: "逐个提问访谈，检验想法是否经得起推敲"
+policy:
+  allow_implicit_invocation: false

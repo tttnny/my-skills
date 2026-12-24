@@ -1,0 +1,5 @@
+interface:
+  display_name: "分类处理"
+  short_description: "让 issue 走完各 triage 角色"
+policy:
+  allow_implicit_invocation: false
