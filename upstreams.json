@@ -45,9 +45,9 @@
   "QingYunA/answer-me-with-html": {
     "skills": {
       "skills/answer-me-with-html": {
-        "base": "c68659545901507d99b9f0ed1d4d6397f591f2ce",
+        "base": "0cb929d89232ab64a70c96620410f026a43b087a",
         "dest": "global/tools/answer-me-with-html",
-        "tree": "9da6edac5cd583f098273cb38f7b364d6a8b11cc"
+        "tree": "f232d25df909ca0b7b2dd8509b9ab87b4cfa322a"
       }
     }
   },
