@@ -1,5 +1,5 @@
 interface:
-  display_name: "路径探索"
+  display_name: "wayfinder"
   short_description: "把大块工作绘成决策工单地图"
 policy:
   allow_implicit_invocation: false

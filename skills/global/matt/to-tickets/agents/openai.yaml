@@ -1,5 +1,5 @@
 interface:
-  display_name: "拆解为工单"
+  display_name: "to-tickets"
   short_description: "把计划拆成追踪弹式工单"
 policy:
   allow_implicit_invocation: false

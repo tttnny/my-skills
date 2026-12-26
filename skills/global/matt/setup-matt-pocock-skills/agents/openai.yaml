@@ -1,5 +1,5 @@
 interface:
-  display_name: "配置 Matt Pocock 技能"
+  display_name: "setup-matt-pocock-skills"
   short_description: "为仓库配置这些技能"
 policy:
   allow_implicit_invocation: false

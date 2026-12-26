@@ -1,5 +1,5 @@
 interface:
-  display_name: "调研"
+  display_name: "research"
   short_description: "基于高可信度的一手资料开展调研"
 policy:
   allow_implicit_invocation: false

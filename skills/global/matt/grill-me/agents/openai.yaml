@@ -1,5 +1,5 @@
 interface:
-  display_name: "盘问我"
+  display_name: "grill-me"
   short_description: "通过追问打磨计划"
 policy:
   allow_implicit_invocation: false

@@ -1,5 +1,5 @@
 interface:
-  display_name: "转化为规格"
+  display_name: "to-spec"
   short_description: "把对话转化为规格"
 policy:
   allow_implicit_invocation: false

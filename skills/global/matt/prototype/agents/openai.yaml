@@ -1,5 +1,5 @@
 interface:
-  display_name: "原型"
+  display_name: "prototype"
   short_description: "用原型回答设计问题"
 policy:
   allow_implicit_invocation: false
