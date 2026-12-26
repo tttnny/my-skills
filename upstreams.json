@@ -7,9 +7,9 @@
         "tree": "16276cc73c2faf4214c145e066d5b72c6d915920"
       },
       "neat-freak": {
-        "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+        "base": "ccc441b85914c02d72455ab00bbe0e79b755dcb3",
         "dest": "global/tools/neat-freak",
-        "tree": "2626b838ef0b59826b97bb6b906794deea5e5ef7"
+        "tree": "272413b353e45ee9d59e0f790da61f9b2cbdd3d2"
       },
       "storage-analyzer": {
         "base": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
