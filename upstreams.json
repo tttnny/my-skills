@@ -160,9 +160,9 @@
         "tree": "f547e992f39401b6300d79ad5e807fbd6f86aad6"
       },
       "skills/poteto-mode": {
-        "base": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+        "base": "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44",
         "dest": "global/pstack/poteto-mode",
-        "tree": "337367a558b40c74bbb25d966cfb9b2b6cba567d"
+        "tree": "e7b0c6e7c4e4e384c07171f00b239dcf2e23121b"
       },
       "skills/principle-attack-the-premise": {
         "base": "cc58f4ecda4c3206af0026671521da066ff549f8",
